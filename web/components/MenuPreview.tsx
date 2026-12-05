@@ -11,8 +11,16 @@ const photos: Record<string, string> = {
   "Chilli Paneer": "chilli-paneer", "Chilli Chicken": "chilli-chicken", "Chocolate Ice Cream": "ice-cream", "Coffee": "coffee",
 };
 
+function scrollDish(el: HTMLDivElement, direction: number) {
+  const card = el.firstElementChild as HTMLElement | null;
+  if (!card) return;
+  const step = card.getBoundingClientRect().width + parseFloat(getComputedStyle(el).columnGap);
+  el.scrollTo({ left: (Math.round(el.scrollLeft / step) + direction) * step, behavior: "smooth" });
+}
+
 export default function MenuPreview({ sections }: { sections: MenuSection[] }) {
   const rail = useRef<HTMLDivElement>(null);
+  const travel = useRef(0);
   const previous = useRef<number | null>(null);
   const followPage = useCallback((section: HTMLElement, progress: number) => {
     const last = previous.current;
@@ -20,7 +28,12 @@ export default function MenuPreview({ sections }: { sections: MenuSection[] }) {
     const el = rail.current;
     if (!el || last === null || progress < .28 || progress > .76 || el.contains(document.activeElement)) return;
     const delta = (progress - last) * (innerHeight + section.offsetHeight);
-    if (Math.abs(delta) < innerHeight / 2) el.scrollLeft += delta * 1.15;
+    if (Math.abs(delta) >= innerHeight / 2) return;
+    travel.current += delta;
+    if (Math.abs(travel.current) >= 160) {
+      scrollDish(el, Math.sign(travel.current));
+      travel.current = 0;
+    }
   }, []);
   const scene = useSceneProgress(followPage);
   const ranks = Object.keys(photos);
@@ -29,7 +42,7 @@ export default function MenuPreview({ sections }: { sections: MenuSection[] }) {
     .sort((a,b) => order(a.item.name) - order(b.item.name));
   function advance(direction: number) {
     const el = rail.current;
-    if (el) el.scrollBy({ left: direction * (el.firstElementChild?.getBoundingClientRect().width || el.clientWidth) + direction * 14, behavior: "smooth" });
+    if (el) scrollDish(el, direction);
   }
   if (!dishes.length) return null;
   return <section ref={scene} className="preview wrap" aria-labelledby="menu-heading"><div>
@@ -49,5 +62,6 @@ export default function MenuPreview({ sections }: { sections: MenuSection[] }) {
       <div className="rail-controls"><button type="button" onClick={() => advance(-1)} aria-label="Previous dishes">←</button><button type="button" onClick={() => advance(1)} aria-label="Next dishes">→</button></div>
     </div></section>;
 }
+
 
 

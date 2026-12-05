@@ -5,10 +5,10 @@ import SharedMeal from "./SharedMeal";
 
 const photos = [
   { image: "park", caption: "Outdoor seating in the park" },
-  { image: "shared-meal", caption: "Sharing a meal · dining illustration" },
+  { image: "momo-table", caption: "Momos with friends · dining illustration" },
   { image: "tables", caption: "Inside the dining room" },
-  { image: "dining", caption: "At a Rasoi table" },
-  { image: "venue", caption: "The restaurant entrance" },
+
+
 ];
 
 export default function VenueGallery() {
@@ -27,7 +27,7 @@ export default function VenueGallery() {
           Math.abs(item.offsetLeft - el.scrollLeft) < Math.abs(items[best].offsetLeft - el.scrollLeft) ? i : best, 0);
         setCurrent(closest);
       }}>
-      {photos.map(photo => <figure key={photo.image}>{photo.image === "shared-meal" ? <SharedMeal/> :
+      {photos.map(photo => <figure key={photo.image}>{photo.image === "momo-table" ? <SharedMeal scene="momo-table"/> :
         <img src={`/media/${photo.image}.jpg`} alt={photo.caption} loading="lazy" decoding="async"/>}</figure>)}
     </div>
     <div className="gallery-controls wrap"><p aria-live="polite">{photos[current].caption}</p><div><small>0{current+1} / 0{photos.length}</small>
@@ -35,3 +35,5 @@ export default function VenueGallery() {
       <button type="button" aria-label="Next photo" onClick={() => move(1)}>›</button></div></div>
   </section>;
 }
+
+
