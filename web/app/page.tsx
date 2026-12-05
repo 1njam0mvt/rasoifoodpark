@@ -3,6 +3,7 @@ import ParkStory from "@/components/ParkStory";
 import DishGallery from "@/components/DishGallery";
 import Film from "@/components/Film";
 import Wordmark from "@/components/Wordmark";
+import SharedMeal from "@/components/SharedMeal";
 import TableTour from "@/components/TableTour";
 import VenueGallery from "@/components/VenueGallery";
 import MenuPreview from "@/components/MenuPreview";
@@ -20,7 +21,7 @@ export default async function Home() {
   const restaurant = {
     "@context": "https://schema.org", "@type": "Restaurant", "@id": origin + "/#restaurant",
     name: "Rasoi Food Park", url: origin + "/", hasMenu: origin + "/menu", telephone: PHONE,
-    image: origin + "/media/venue.jpg", servesCuisine: ["Indian", "Chinese"], hasMap: directions, geo: { "@type": "GeoCoordinates", ...locationPin },
+    image: origin + "/media/park.jpg", logo: origin + "/icons/rasoi-logo.webp", servesCuisine: ["Indian", "Chinese"], hasMap: directions, geo: { "@type": "GeoCoordinates", ...locationPin },
     address: info?.address || { "@type": "PostalAddress", streetAddress: "Baliadanga, NH-12", addressLocality: "Kaliachak, Malda", addressRegion: "West Bengal", addressCountry: "IN" },
   };
   return <>
@@ -28,8 +29,8 @@ export default async function Home() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurant).replace(/</g, "\\u003c") }} />
     <main id="main">
       <section className="hero" id="top" aria-labelledby="hero-title">
-        <Film file="/media/venue.mp4" poster="/media/venue.jpg" label="A silent tour of Rasoi Food Park" />
-        <div className="hero-shade" />
+        <Film file="/media/arrival.mp4" mobileFile="/media/arrival-mobile.mp4" poster="/media/arrival.webp" label="From the trees and outdoor seating to the booths at Rasoi Food Park" />
+        <div className="hero-shade" /><div className="hero-sign" aria-hidden="true">Rasoi Food Park<small>A family restaurant</small></div>
         <div className="hero-in wrap"><div className="hero-copy">
           <h1 className="display" id="hero-title">Rasoi Food Park</h1>
           <p className="hero-sub">Indian &amp; Chinese kitchen · Family restaurant</p>
@@ -38,11 +39,11 @@ export default async function Home() {
         </div><a className="scroll-link" href="#kitchen" aria-label="Scroll to the kitchen gallery">↓</a></div>
       </section>
       <DishGallery/>
-      <ParkStory/>
+      <ParkStory/><div className="wave-break" aria-hidden="true"/>
       <VenueGallery/><MenuPreview sections={sections}/><TableTour/>
       <section className="menu-invite"><p className="eyebrow">Rasoi Food Park</p><h2 className="display">Fresh from the tandoor.<br/>Biryani by the bowl.<br/><em>Made to share.</em></h2><a className="pill pill-red" href="/menu">Open the full menu <span aria-hidden="true">↗</span></a><Wordmark/></section>
-      <figure className="room-portrait wrap"><img src="/media/tables.jpg" alt="Wooden table between the booths at Rasoi Food Park" loading="lazy"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
-      <section id="visit" className="visit wrap"><img src="/media/venue.jpg" alt="Rasoi Food Park in Kaliachak" loading="lazy"/><div>
+      <figure className="room-portrait wrap"><SharedMeal sizes="94vw"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
+      <section id="visit" className="visit wrap"><img src="/media/park.jpg" alt="Outdoor seating at Rasoi Food Park in Kaliachak" loading="lazy"/><div>
         <p className="eyebrow">Visit Rasoi</p><h2 className="display">Come by.<br/>Order ahead.</h2>
         <dl><div><dt>Find us</dt><dd>{info?.address || ADDRESS}</dd></div>{info?.opening_hours_text && <div><dt>Hours</dt><dd>{info.opening_hours_text}</dd></div>}
         <div><dt>Home delivery</dt><dd><a href={`tel:${PHONE}`}>{PHONE === "+919775901111" ? "+91 97759 01111" : PHONE}</a></dd></div></dl>
@@ -57,5 +58,8 @@ export default async function Home() {
     </main><Footer info={info}/>
   </>;
 }
+
+
+
 
 
