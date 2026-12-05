@@ -1,0 +1,1085 @@
+[
+  {
+    "name": "Beverages",
+    "items": [
+      {
+        "name": "Tea",
+        "price": 50
+      },
+      {
+        "name": "Coffee",
+        "price": 50
+      },
+      {
+        "name": "Coffee Mocha",
+        "price": 160
+      },
+      {
+        "name": "Hot Chocolate",
+        "price": 160
+      },
+      {
+        "name": "Black Coffee",
+        "price": 50
+      },
+      {
+        "name": "Special Coffee",
+        "price": 75
+      },
+      {
+        "name": "Cold Coffee",
+        "price": 140
+      },
+      {
+        "name": "Cold Coffee with",
+        "price": 170,
+        "description": "Ask your server about this variation."
+      },
+      {
+        "name": "Mango Lassi",
+        "price": 85
+      },
+      {
+        "name": "Lassi",
+        "price": 75
+      },
+      {
+        "name": "Cold Drinks",
+        "price": 30
+      },
+      {
+        "name": "Masala Cold Drinks",
+        "price": 75
+      },
+      {
+        "name": "Fresh Lime Soda",
+        "price": 75
+      },
+      {
+        "name": "Masala Soda",
+        "price": 75
+      },
+      {
+        "name": "Blue Lagoon",
+        "price": 120
+      },
+      {
+        "name": "Virgin Mojito",
+        "price": 150
+      },
+      {
+        "name": "Vanilla Shake",
+        "price": 140
+      },
+      {
+        "name": "Strawberry Shake",
+        "price": 140
+      },
+      {
+        "name": "Butterscotch Shake",
+        "price": 140
+      },
+      {
+        "name": "Chocolate Shake",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "name": "Pasta",
+    "items": [
+      {
+        "name": "Pasta in White Sauce",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 310
+          },
+          {
+            "name": "Non-veg",
+            "price": 360
+          }
+        ]
+      },
+      {
+        "name": "Pasta in Red Sauce",
+        "price": null,
+        "description": "Ask your server about the first option, printed as N.",
+        "variants": [
+          {
+            "name": "N",
+            "price": 310
+          },
+          {
+            "name": "Non-veg",
+            "price": 360
+          }
+        ]
+      },
+      {
+        "name": "Pasta in Mixed Sauce",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 310
+          },
+          {
+            "name": "Non-veg",
+            "price": 370
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pizza",
+    "items": [
+      {
+        "name": "Exotic Vegetable Pizza",
+        "price": null,
+        "variants": [
+          {
+            "name": "Small",
+            "price": 360
+          },
+          {
+            "name": "Big",
+            "price": 460
+          }
+        ]
+      },
+      {
+        "name": "Paneer Supreme Pizza",
+        "price": null,
+        "variants": [
+          {
+            "name": "Small",
+            "price": 360
+          },
+          {
+            "name": "Big",
+            "price": 460
+          }
+        ]
+      },
+      {
+        "name": "Cheese Corn Pizza",
+        "price": null,
+        "variants": [
+          {
+            "name": "Small",
+            "price": 410
+          },
+          {
+            "name": "Big",
+            "price": 510
+          }
+        ]
+      },
+      {
+        "name": "Super Chicken Pizza",
+        "price": null,
+        "variants": [
+          {
+            "name": "Small",
+            "price": 360
+          },
+          {
+            "name": "Big",
+            "price": 460
+          }
+        ]
+      },
+      {
+        "name": "BBQ Chicken Pizza",
+        "price": null,
+        "variants": [
+          {
+            "name": "Small",
+            "price": 410
+          },
+          {
+            "name": "Big",
+            "price": 510
+          }
+        ]
+      },
+      {
+        "name": "Extra Cheese",
+        "price": 50
+      },
+      {
+        "name": "Extra Chicken",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "name": "Sandwich & Burger",
+    "items": [
+      {
+        "name": "Veg Sandwich",
+        "price": 110
+      },
+      {
+        "name": "Chicken Sandwich",
+        "price": 140
+      },
+      {
+        "name": "Cheese Corn Sandwich",
+        "price": 160
+      },
+      {
+        "name": "Paneer Sandwich",
+        "price": 160
+      },
+      {
+        "name": "Veg Burger",
+        "price": 140
+      },
+      {
+        "name": "Chicken Burger",
+        "price": 160
+      }
+    ]
+  },
+  {
+    "name": "Soup",
+    "items": [
+      {
+        "name": "Manchow Soup",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 140
+          },
+          {
+            "name": "Non-veg",
+            "price": 160
+          }
+        ]
+      },
+      {
+        "name": "Hot & Sour Soup",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 140
+          },
+          {
+            "name": "Non-veg",
+            "price": 160
+          }
+        ]
+      },
+      {
+        "name": "Lemon Coriander Soup",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 130
+          },
+          {
+            "name": "Non-veg",
+            "price": 150
+          }
+        ]
+      },
+      {
+        "name": "Clear Soup",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 110
+          },
+          {
+            "name": "Non-veg",
+            "price": 130
+          }
+        ]
+      },
+      {
+        "name": "Sweet Corn Soup",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 130
+          },
+          {
+            "name": "Non-veg",
+            "price": 140
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Evening Snacks",
+    "items": [
+      {
+        "name": "Chicken Pakoda",
+        "price": null,
+        "variants": [
+          {
+            "name": "Full",
+            "price": 160
+          },
+          {
+            "name": "Half",
+            "price": 120
+          }
+        ]
+      },
+      {
+        "name": "Paneer Pakoda",
+        "price": null,
+        "variants": [
+          {
+            "name": "Full",
+            "price": 240
+          },
+          {
+            "name": "Half",
+            "price": 180
+          }
+        ]
+      },
+      {
+        "name": "French Fries",
+        "price": 160
+      },
+      {
+        "name": "Fish Finger",
+        "price": 290
+      },
+      {
+        "name": "Chicken Steamed Momo",
+        "price": 130
+      },
+      {
+        "name": "Chicken Fried Momo",
+        "price": 140
+      },
+      {
+        "name": "Chicken Pan Fried Momo",
+        "price": 170
+      },
+      {
+        "name": "Chicken Schezwan Momo",
+        "price": 170
+      },
+      {
+        "name": "Chicken Lollipop",
+        "price": null,
+        "variants": [
+          {
+            "name": "Full",
+            "price": 270
+          },
+          {
+            "name": "Half",
+            "price": 200
+          }
+        ]
+      },
+      {
+        "name": "Honey Chicken Lollipop",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 280
+          },
+          {
+            "name": "Option 2",
+            "price": 210
+          }
+        ]
+      },
+      {
+        "name": "Chicken Nuggets",
+        "price": 220
+      }
+    ]
+  },
+  {
+    "name": "Tandoor Starters · Non-Veg",
+    "items": [
+      {
+        "name": "Tandoori Platter",
+        "price": 800
+      },
+      {
+        "name": "Whole Tandoori Chicken",
+        "price": 630
+      },
+      {
+        "name": "Tandoori Chicken",
+        "price": null,
+        "variants": [
+          {
+            "name": "Full",
+            "price": 510
+          },
+          {
+            "name": "Half",
+            "price": 280
+          }
+        ]
+      },
+      {
+        "name": "Afghani Tandoori Chicken",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 550
+          },
+          {
+            "name": "Option 2",
+            "price": 300
+          }
+        ]
+      },
+      {
+        "name": "Tengri Kabab",
+        "price": null,
+        "variants": [
+          {
+            "name": "Full",
+            "price": 350
+          },
+          {
+            "name": "Half",
+            "price": 200
+          }
+        ]
+      },
+      {
+        "name": "Reshmi Kabab",
+        "price": 330
+      },
+      {
+        "name": "Chicken Tikka",
+        "price": 300
+      },
+      {
+        "name": "Hariyali Chicken Tikka",
+        "price": 330
+      },
+      {
+        "name": "Chicken Malai Tikka",
+        "price": 380
+      },
+      {
+        "name": "Chicken Seekh Kabab",
+        "price": 280
+      },
+      {
+        "name": "Chicken Lesuni Tikka",
+        "price": 340
+      },
+      {
+        "name": "Hariyali Tengri Kabab",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 360
+          },
+          {
+            "name": "Option 2",
+            "price": 210
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tandoor Starters · Veg",
+    "items": [
+      {
+        "name": "Paneer Tikka",
+        "price": 380
+      },
+      {
+        "name": "Paneer Malai Tikka",
+        "price": 400
+      },
+      {
+        "name": "Stuffed Paneer Tikka",
+        "price": 510
+      },
+      {
+        "name": "Saffron Malai Tikka",
+        "price": 530
+      }
+    ]
+  },
+  {
+    "name": "Indian Gravy · Non-Veg",
+    "items": [
+      {
+        "name": "Chicken Kasha",
+        "price": 230
+      },
+      {
+        "name": "Chicken Curry",
+        "price": 230
+      },
+      {
+        "name": "Chicken Bharta",
+        "price": 270
+      },
+      {
+        "name": "Murgh Masala",
+        "price": 270
+      },
+      {
+        "name": "Murgh Tikka Butter Masala",
+        "price": 330
+      },
+      {
+        "name": "Chicken Butter Masala",
+        "price": 270
+      },
+      {
+        "name": "Kadhai Chicken",
+        "price": 270
+      },
+      {
+        "name": "Chicken Do Piyaza",
+        "price": 270
+      },
+      {
+        "name": "Punjabi Chicken Masala",
+        "price": 380
+      },
+      {
+        "name": "Tandoori Chicken Butter Masala",
+        "price": 380
+      },
+      {
+        "name": "Tengri Masala",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 460
+          },
+          {
+            "name": "Option 2",
+            "price": 260
+          }
+        ]
+      },
+      {
+        "name": "Methi Chicken",
+        "price": 310
+      },
+      {
+        "name": "Mutton Kasa",
+        "price": null,
+        "variants": [
+          {
+            "name": "6 pieces",
+            "price": 550
+          },
+          {
+            "name": "3 pieces",
+            "price": 300
+          }
+        ]
+      },
+      {
+        "name": "Afghani Masala",
+        "price": 390
+      }
+    ]
+  },
+  {
+    "name": "Indian Gravy · Veg",
+    "items": [
+      {
+        "name": "Mix Veg",
+        "price": 200
+      },
+      {
+        "name": "Kadhai Veg",
+        "price": 210
+      },
+      {
+        "name": "Aloo Gobhi",
+        "price": 160
+      },
+      {
+        "name": "Aloo Matar",
+        "price": 160
+      },
+      {
+        "name": "Chana Masala",
+        "price": 170
+      },
+      {
+        "name": "Paneer Butter Masala",
+        "price": 270
+      },
+      {
+        "name": "Paneer Tikka Butter Masala",
+        "price": 380
+      },
+      {
+        "name": "Kadhai Paneer",
+        "price": 270
+      },
+      {
+        "name": "Paneer Do Piyaza",
+        "price": 270
+      },
+      {
+        "name": "Shahi Paneer",
+        "price": 330
+      },
+      {
+        "name": "Matar Paneer",
+        "price": 270
+      },
+      {
+        "name": "Mushroom Masala",
+        "price": 270
+      }
+    ]
+  },
+  {
+    "name": "Rice & Roti",
+    "items": [
+      {
+        "name": "Steamed Rice",
+        "price": 100
+      },
+      {
+        "name": "Jeera Rice",
+        "price": 140
+      },
+      {
+        "name": "Veg Pulao",
+        "price": 170
+      },
+      {
+        "name": "Kashmiri Pulao",
+        "price": 260
+      },
+      {
+        "name": "Tawa Roti",
+        "price": 25
+      },
+      {
+        "name": "Tandoori Roti",
+        "price": 25
+      },
+      {
+        "name": "Butter Tandoori Roti",
+        "price": 30
+      },
+      {
+        "name": "Plain Naan",
+        "price": 45
+      },
+      {
+        "name": "Butter Naan",
+        "price": 55
+      },
+      {
+        "name": "Garlic Naan",
+        "price": 65
+      },
+      {
+        "name": "Cheese Naan",
+        "price": null
+      },
+      {
+        "name": "Cheese Garlic Naan",
+        "price": null
+      },
+      {
+        "name": "Masala Kulcha",
+        "price": 95
+      },
+      {
+        "name": "Paneer Kulcha",
+        "price": 105
+      },
+      {
+        "name": "Tandoori Laccha Paratha",
+        "price": 45
+      }
+    ]
+  },
+  {
+    "name": "Biryani",
+    "items": [
+      {
+        "name": "Chicken Biryani",
+        "price": 170
+      },
+      {
+        "name": "Special Chicken Biryani",
+        "price": 290
+      },
+      {
+        "name": "Mutton Biryani",
+        "price": 320
+      },
+      {
+        "name": "Special Mutton Biryani",
+        "price": 590
+      },
+      {
+        "name": "Egg Biryani",
+        "price": 110
+      },
+      {
+        "name": "Aloo Biryani",
+        "price": 100
+      },
+      {
+        "name": "Extra Chicken",
+        "price": 85
+      },
+      {
+        "name": "Extra Mutton",
+        "price": 190
+      },
+      {
+        "name": "Extra Egg",
+        "price": 15
+      },
+      {
+        "name": "Extra Aloo",
+        "price": 10
+      }
+    ]
+  },
+  {
+    "name": "Dal",
+    "items": [
+      {
+        "name": "Yellow Dal Tadka",
+        "price": 150
+      },
+      {
+        "name": "Dal Makhni",
+        "price": 260
+      },
+      {
+        "name": "Dal Fry",
+        "price": 120
+      }
+    ]
+  },
+  {
+    "name": "Egg",
+    "items": [
+      {
+        "name": "Egg Masala",
+        "price": 150
+      },
+      {
+        "name": "Egg Curry",
+        "price": 130
+      },
+      {
+        "name": "Egg Omelette",
+        "price": 90
+      },
+      {
+        "name": "Poached Egg",
+        "price": 80
+      }
+    ]
+  },
+  {
+    "name": "Chinese · Non-Veg",
+    "items": [
+      {
+        "name": "Chilli Chicken",
+        "price": null,
+        "variants": [
+          {
+            "name": "Dry",
+            "price": 260
+          },
+          {
+            "name": "Gravy",
+            "price": 280
+          }
+        ]
+      },
+      {
+        "name": "Lemon Coriander Chicken",
+        "price": 340
+      },
+      {
+        "name": "Crispy Chicken",
+        "price": 300
+      },
+      {
+        "name": "Crispy Honey Chicken",
+        "price": 340
+      },
+      {
+        "name": "Dragon Chicken",
+        "price": 380
+      },
+      {
+        "name": "Chicken 65",
+        "price": 300
+      },
+      {
+        "name": "Chicken Manchurian",
+        "price": null,
+        "variants": [
+          {
+            "name": "Dry",
+            "price": 270
+          },
+          {
+            "name": "Gravy",
+            "price": 300
+          }
+        ]
+      },
+      {
+        "name": "Drums of Heaven",
+        "price": 270
+      },
+      {
+        "name": "Garlic Chicken",
+        "price": 300
+      }
+    ]
+  },
+  {
+    "name": "Chinese Rice & Noodles",
+    "items": [
+      {
+        "name": "Hakka Noodles",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 150
+          },
+          {
+            "name": "Egg",
+            "price": 160
+          },
+          {
+            "name": "Chicken",
+            "price": 190
+          },
+          {
+            "name": "Mix",
+            "price": 230
+          }
+        ]
+      },
+      {
+        "name": "Schezwan Noodles",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 150
+          },
+          {
+            "name": "Egg",
+            "price": 180
+          },
+          {
+            "name": "Chicken",
+            "price": 200
+          },
+          {
+            "name": "Mix",
+            "price": 250
+          }
+        ]
+      },
+      {
+        "name": "Chilli Garlic Noodles",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 170
+          },
+          {
+            "name": "Egg",
+            "price": 180
+          },
+          {
+            "name": "Chicken",
+            "price": 200
+          },
+          {
+            "name": "Mix",
+            "price": 250
+          }
+        ]
+      },
+      {
+        "name": "Fried Rice",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 150
+          },
+          {
+            "name": "Egg",
+            "price": 160
+          },
+          {
+            "name": "Chicken",
+            "price": 190
+          },
+          {
+            "name": "Mix",
+            "price": 230
+          }
+        ]
+      },
+      {
+        "name": "Schezwan Fried Rice",
+        "price": null,
+        "variants": [
+          {
+            "name": "Veg",
+            "price": 170
+          },
+          {
+            "name": "Egg",
+            "price": 180
+          },
+          {
+            "name": "Chicken",
+            "price": 200
+          },
+          {
+            "name": "Mix",
+            "price": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chinese · Veg",
+    "items": [
+      {
+        "name": "Chilli Paneer",
+        "price": null,
+        "variants": [
+          {
+            "name": "Dry",
+            "price": 260
+          },
+          {
+            "name": "Gravy",
+            "price": 290
+          }
+        ]
+      },
+      {
+        "name": "Paneer Manchurian",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 270
+          },
+          {
+            "name": "Option 2",
+            "price": 300
+          }
+        ]
+      },
+      {
+        "name": "Schezwan Paneer",
+        "price": null,
+        "variants": [
+          {
+            "name": "Option 1",
+            "price": 300
+          },
+          {
+            "name": "Option 2",
+            "price": 330
+          }
+        ]
+      },
+      {
+        "name": "Crispy Chilli Baby Corn",
+        "price": 260
+      },
+      {
+        "name": "Paneer 65",
+        "price": 290
+      }
+    ]
+  },
+  {
+    "name": "Salad & Raita",
+    "items": [
+      {
+        "name": "Mixed Vegetable Raita",
+        "price": 90
+      },
+      {
+        "name": "Green Salad",
+        "price": 80
+      },
+      {
+        "name": "Onion Salad",
+        "price": 60
+      },
+      {
+        "name": "Cucumber Salad",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "name": "Dessert",
+    "items": [
+      {
+        "name": "Vanilla Ice Cream",
+        "price": 110
+      },
+      {
+        "name": "Butterscotch Ice Cream",
+        "price": 130
+      },
+      {
+        "name": "Chocolate Ice Cream",
+        "price": 130
+      },
+      {
+        "name": "Phirni",
+        "price": 70
+      },
+      {
+        "name": "Chocolate Brownie with Vanilla Ice Cream",
+        "price": 190
+      }
+    ]
+  }
+]

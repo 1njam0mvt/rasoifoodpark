@@ -1,0 +1,24 @@
+﻿"use client";
+
+import { useState } from "react";
+import Film from "./Film";
+
+const views = [
+  { name: "The tables", image: "tables.jpg", caption: "A closer look at the seating inside Rasoi Food Park." },
+  { name: "At the table", image: "dining.jpg", caption: "The Rasoi menu on a dining table inside the restaurant." },
+  { name: "The park", image: "park.jpg", caption: "A-frame shelters and open-air seating in the park." },
+];
+export default function TableTour() {
+  const [index, setIndex] = useState(0);
+  const view = views[index];
+  return <section id="rooms" className="tour wrap" aria-labelledby="tour-title"><div>
+    <p className="eyebrow">The space</p><h2 className="display" id="tour-title">Find your<br/>table.</h2>
+    <p className="tour-caption" aria-live="polite">{view.caption}</p>
+    <div className="tour-tabs" role="group" aria-label="Choose a venue view">{views.map((item,i) =>
+      <button key={item.name} type="button" aria-pressed={i === index} onClick={() => setIndex(i)}>{item.name}</button>)}</div>
+    </div><figure className="view-frame">{index === 0 ? <Film file="/media/tables.mp4" poster="/media/tables.jpg" label="Silent film of the tables at Rasoi" /> : <img src={`/media/${view.image}`} alt={view.caption} loading="lazy"/>}
+    <figcaption><span>{view.name}</span><span>0{index+1} / 03</span></figcaption><a className="venue-photo-link" href="https://www.justdial.com/Malda/Rasoi-Food-Park-Near-Bdo-Office-Baliadanga/9999P3512-3512-220625014751-X4W9_BZDET/photos">More Rasoi photos on Justdial ↗</a></figure></section>;
+}
+
+
+
