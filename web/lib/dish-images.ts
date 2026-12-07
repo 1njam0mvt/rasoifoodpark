@@ -1,8 +1,9 @@
 ﻿export const featuredPhotos: Record<string, string> = {
+  "Chicken Pan Fried Momo":"pan-momo", "Chicken Steamed Momo":"steamed-momo", "Chicken Lollipop":"lollipop", "Cold Coffee":"cold-coffee",
   "Chicken Biryani":"biryani", "Chicken Curry":"curry", "Paneer Butter Masala":"paneer",
-  "Chicken Steamed Momo":"momos", "Hakka Noodles":"noodles", "Pasta in White Sauce":"pasta",
+  "Hakka Noodles":"noodles", "Pasta in White Sauce":"pasta",
   "Yellow Dal Tadka":"dal", "Mixed Vegetable Raita":"raita", "Green Salad":"salad",
-  "Chilli Paneer":"chilli-paneer", "Chilli Chicken":"chilli-chicken", "Chocolate Ice Cream":"ice-cream", "Coffee":"coffee",
+  "Chilli Paneer":"chilli-paneer", "Chilli Chicken":"chilli-chicken", "Chocolate Ice Cream":"sundae", "Coffee":"cappuccino",
 };
 
 export function dishImage(name: string, category: string) {
@@ -25,4 +26,5 @@ export function dishImage(name: string, category: string) {
   if (category === "Indian Gravy · Veg" && /paneer/.test(text)) return "/media/dishes/18.webp";
   return null;
 }
+
 

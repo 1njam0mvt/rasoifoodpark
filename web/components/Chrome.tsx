@@ -8,7 +8,7 @@ export const directions = `https://www.google.com/maps/dir/?api=1&destination=${
 export const justdial = "https://www.justdial.com/Malda/Rasoi-Food-Park-Near-Bdo-Office-Baliadanga/9999P3512-3512-220625014751-X4W9_BZDET";
 export function Header() {
   return <header className="top"><div className="top-in">
-    <a className="brand" href="/#top" aria-label="Rasoi Food Park, home"><img className="brand-lockup" src="/icons/rasoi-header.webp" width="116" height="46" alt="Rasoi Food Park"/></a>
+    <a className="brand" href="/#top" aria-label="Rasoi Food Park, home"><img className="brand-lockup" src="/icons/rasoi-header.webp" width="116" height="46" alt=""/><span className="brand-name">Rasoi Food Park</span></a>
     <nav aria-label="Main" className="links"><a href="/menu">Menu</a><a href="/#gallery">Gallery</a><a href="/#rooms">The tables</a><a href="/#visit">Visit</a></nav>
     <a className="pill pill-red sm" href={process.env.NEXT_PUBLIC_CUSTOMER_URL || `tel:${PHONE}`}>{process.env.NEXT_PUBLIC_CUSTOMER_URL ? "Order online" : "Call to order"} <span aria-hidden="true">↗</span></a>
   </div></header>;
@@ -20,6 +20,7 @@ export function Footer({ info }: { info: Info | null }) {
     <nav aria-label="Footer"><a href="/menu">Menu</a><a href={directions}>Directions ↗</a><a href="#main">Back to top ↑</a></nav>
   </div></footer>;
 }
+
 
 
 

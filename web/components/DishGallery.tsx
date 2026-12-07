@@ -5,6 +5,7 @@ import useSceneProgress from "./useSceneProgress";
 const dishes = [
   ["curry", "Chicken curry"], ["momos", "Momos"], ["biryani", "Biryani"],
   ["noodles", "Noodles"], ["paneer", "Paneer butter masala"],
+  ["cold-coffee", "Cold coffee"], ["cappuccino", "Coffee"], ["sundae", "Ice cream"], ["lollipop", "Chicken lollipop"], ["pan-momo", "Pan-fried momos"],
 ];
 
 function paint(scene: HTMLElement, progress: number) {
@@ -36,6 +37,7 @@ export default function DishGallery() {
     <div className="actions"><a className="pill pill-red" href="/menu">Explore the menu</a><a className="pill pill-outline" href="#gallery">See the space</a></div></div>
   </section>;
 }
+
 
 
 
