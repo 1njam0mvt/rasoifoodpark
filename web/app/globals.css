@@ -278,3 +278,7 @@ body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
 @media(max-width:760px) { .brand .brand-lockup { height:37px; } }
 .table-detail { margin-top:22px; padding:18px; border:1px solid var(--line); border-radius:14px; }
 .table-detail p { margin-bottom:12px; }
+.room-portrait video { width:100%; height:clamp(340px,72svh,780px); object-fit:cover; object-position:center 27%; }
+@media(max-width:760px) {
+ .room-portrait video { height:auto; aspect-ratio:4/3; }
+}

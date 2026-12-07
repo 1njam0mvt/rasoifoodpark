@@ -3,7 +3,7 @@ import ParkStory from "@/components/ParkStory";
 import DishGallery from "@/components/DishGallery";
 import Film from "@/components/Film";
 import Wordmark from "@/components/Wordmark";
-import SharedMeal from "@/components/SharedMeal";
+
 import TableTour from "@/components/TableTour";
 import VenueGallery from "@/components/VenueGallery";
 import MenuPreview from "@/components/MenuPreview";
@@ -42,7 +42,7 @@ export default async function Home() {
       <ParkStory/><div className="wave-break" aria-hidden="true"/>
       <VenueGallery/><MenuPreview sections={sections}/><TableTour/>
       <section className="menu-invite"><p className="eyebrow">Rasoi Food Park</p><h2 className="display">Fresh from the tandoor.<br/>Biryani by the bowl.<br/><em>Made to share.</em></h2><a className="pill pill-red" href="/menu">Open the full menu <span aria-hidden="true">↗</span></a><Wordmark/></section>
-      <figure className="room-portrait wrap"><SharedMeal scene="family-lunch" sizes="94vw"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
+      <figure className="room-portrait wrap"><Film file="/media/dining-room-loop.mp4" poster="/media/family-lunch-1200.webp" label="Animated family, couple and student dining scenes at Rasoi"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
       <section id="visit" className="visit wrap"><img src="/media/visit-front.webp" alt="Front entrance of Rasoi Food Park in Baliadanga" loading="lazy"/><div>
         <p className="eyebrow">Visit Rasoi</p><h2 className="display">Come by.<br/>Order ahead.</h2>
         <dl><div><dt>Find us</dt><dd>{info?.address || ADDRESS}</dd></div>{info?.opening_hours_text && <div><dt>Hours</dt><dd>{info.opening_hours_text}</dd></div>}
@@ -58,6 +58,7 @@ export default async function Home() {
     </main><Footer info={info}/>
   </>;
 }
+
 
 
 
