@@ -1,5 +1,5 @@
 ﻿import { pageMetadata } from "@/lib/seo";
-import { Footer, Header } from "@/components/Chrome";
+import { Footer, Header, PHONE } from "@/components/Chrome";
 import { getInfo, getMenuBook } from "@/lib/api";
 import MenuIndex from "./MenuIndex";
 import styles from "./menu.module.css";
@@ -21,10 +21,11 @@ export default async function FullMenu() {
           </div>
           <img src="/media/venue.jpg" alt="" className={styles.venue} />
         </header>
-        <MenuIndex sections={sections} />
+        <MenuIndex sections={sections} phone={process.env.RASOI_WHATSAPP_PHONE || PHONE} />
       </main>
       <Footer info={info} />
     </>
   );
 }
+
 

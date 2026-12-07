@@ -124,3 +124,7 @@
   .selectWrap { justify-content: space-between; }
   .selectWrap select { max-width: 73%; }
 }
+.dishPhoto { float:right; width:84px; height:84px; margin:0 0 8px 14px; border-radius:10px; object-fit:cover; }
+.dish { display:flow-root; }
+.order { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-top:10px; font-size:.8rem; }
+.order a,.order select { display:inline-flex; align-items:center; min-height:44px; max-width:100%; padding:6px 12px; border:1px solid var(--menu-rule); border-radius:8px; background:#fff9ef; color:var(--menu-wine); }

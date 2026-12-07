@@ -29,7 +29,7 @@ export default async function Home() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurant).replace(/</g, "\\u003c") }} />
     <main id="main">
       <section className="hero" id="top" aria-labelledby="hero-title">
-        <Film file="/media/arrival.mp4" mobileFile="/media/arrival-mobile.mp4" poster="/media/arrival.webp" label="The restaurant entrance, the park and diners enjoying a meal" />
+        <Film priority file="/media/arrival.mp4" mobileFile="/media/arrival-mobile.mp4" poster="/media/arrival.webp" label="The restaurant entrance, the park and diners enjoying a meal" />
         <div className="hero-shade" /><div className="hero-sign" aria-hidden="true">Rasoi Food Park<small>A family restaurant</small></div>
         <div className="hero-in wrap"><div className="hero-copy">
           <h1 className="display" id="hero-title">Rasoi Food Park</h1>
@@ -43,7 +43,7 @@ export default async function Home() {
       <VenueGallery/><MenuPreview sections={sections}/><TableTour/>
       <section className="menu-invite"><p className="eyebrow">Rasoi Food Park</p><h2 className="display">Fresh from the tandoor.<br/>Biryani by the bowl.<br/><em>Made to share.</em></h2><a className="pill pill-red" href="/menu">Open the full menu <span aria-hidden="true">↗</span></a><Wordmark/></section>
       <figure className="room-portrait wrap"><SharedMeal scene="family-lunch" sizes="94vw"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
-      <section id="visit" className="visit wrap"><img src="/media/venue.jpg" alt="Front entrance of Rasoi Food Park in Baliadanga" loading="lazy"/><div>
+      <section id="visit" className="visit wrap"><img src="/media/visit-front.webp" alt="Front entrance of Rasoi Food Park in Baliadanga" loading="lazy"/><div>
         <p className="eyebrow">Visit Rasoi</p><h2 className="display">Come by.<br/>Order ahead.</h2>
         <dl><div><dt>Find us</dt><dd>{info?.address || ADDRESS}</dd></div>{info?.opening_hours_text && <div><dt>Hours</dt><dd>{info.opening_hours_text}</dd></div>}
         <div><dt>Home delivery</dt><dd><a href={`tel:${PHONE}`}>{PHONE === "+919775901111" ? "+91 97759 01111" : PHONE}</a></dd></div></dl>
@@ -58,6 +58,7 @@ export default async function Home() {
     </main><Footer info={info}/>
   </>;
 }
+
 
 
 

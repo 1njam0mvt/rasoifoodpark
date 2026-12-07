@@ -1,6 +1,7 @@
 ﻿"use client";
 
 import { useState } from "react";
+import { PHONE, directions } from "./Chrome";
 import Film from "./Film";
 import SharedMeal from "./SharedMeal";
 
@@ -18,9 +19,16 @@ export default function TableTour() {
     <p className="tour-caption" aria-live="polite">{view.caption}</p>
     <div className="tour-tabs" role="group" aria-label="Choose a venue view">{views.map((item,i) =>
       <button key={item.name} type="button" aria-pressed={i === index} onClick={() => setIndex(i)}>{item.name}</button>)}</div>
-    </div><figure className="view-frame">{index === 0 ? <SharedMeal/> : index === 1 ? <Film file="/media/tables.mp4" poster="/media/supper-560.webp" label="An animated dining illustration of guests sharing a meal at Rasoi" /> : <img src={`/media/${view.image}`} alt={view.caption} loading="lazy"/>}
+      <div className="table-detail" key={view.name}>
+        {index === 0 && <><p>Planning a meal together? Call to check seating for your group.</p><a className="pill pill-red" href={"tel:" + PHONE}>Ask about seating</a></>}
+        {index === 1 && <><p>Watch the dining scene, then choose what to share.</p><a className="pill pill-red" href="/menu#category-Biryani">Browse biryani</a></>}
+        {index === 2 && <><p>Choose a dish or size and send your request to Rasoi.</p><a className="pill pill-red" href="/menu">Browse and order</a></>}
+        {index === 3 && <><p>Find the outdoor grounds off NH-12 in Baliadanga.</p><a className="pill pill-red" href={directions}>Get directions</a></>}
+      </div>
+    </div><figure className="view-frame">{index === 0 ? <SharedMeal/> : index === 1 ? <Film file="/media/tables.mp4" poster="/media/supper-560.webp" label="An animated dining illustration of guests sharing a meal at Rasoi" /> : index === 3 ? <Film file="/media/park-tour.mp4" poster="/media/outdoor-view.jpg" label={view.caption}/> : <img src={`/media/${view.image}`} alt={view.caption} loading="lazy"/>}
     <figcaption><span>{view.name}</span><span>0{index+1} / 0{views.length}</span></figcaption><a className="venue-photo-link" href="https://www.justdial.com/Malda/Rasoi-Food-Park-Near-Bdo-Office-Baliadanga/9999P3512-3512-220625014751-X4W9_BZDET/photos">More Rasoi photos on Justdial ↗</a></figure></section>;
 }
+
 
 
 
