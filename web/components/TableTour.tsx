@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import { PHONE, directions } from "./Chrome";
@@ -25,7 +25,7 @@ export default function TableTour() {
         {index === 2 && <><p>Start with momos for the table, then browse noodles, curries and biryani.</p><a className="pill pill-red" href="/menu">Browse and order</a></>}
         {index === 3 && <><p>Explore the outdoor seating, or call to check space for your group.</p><a className="pill pill-red" href={directions}>Get directions</a> <a className="pill pill-outline" href={"tel:" + PHONE}>Call Rasoi</a></>}
       </div>
-    </div><figure className="view-frame">{index === 0 ? <SharedMeal/> : index === 1 ? <Film file="/media/table-scenes-loop.mp4" poster="/media/supper-560.webp" label="Animated couple, student and family dining scenes at Rasoi" /> : index === 3 ? <Film file="/media/park-tour-4k.mp4" mobileFile="/media/park-tour-mobile.mp4" poster="/media/outdoor-view.jpg" label={view.caption}/> : <img src={`/media/${view.image}`} alt={view.caption} loading="lazy"/>}
+    </div><figure className="view-frame">{index === 0 ? <SharedMeal/> : index === 1 ? <Film file="/media/booth-film.mp4" mobileFile="/media/booth-film-mobile.mp4" poster="/media/window-booth.webp" label="Guests seated in the green booths at Rasoi" /> : index === 3 ? <Film file="/media/park-tour-4k.mp4" mobileFile="/media/park-tour-mobile.mp4" poster="/media/outdoor-view.jpg" label={view.caption}/> : <img src={`/media/${view.image}`} alt={view.caption} loading="lazy"/>}
     <figcaption><span>{view.name}</span><span>0{index+1} / 0{views.length}</span></figcaption><a className="venue-photo-link" href="https://www.justdial.com/Malda/Rasoi-Food-Park-Near-Bdo-Office-Baliadanga/9999P3512-3512-220625014751-X4W9_BZDET/photos">More Rasoi photos on Justdial ↗</a></figure></section>;
 }
 
