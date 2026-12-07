@@ -8,7 +8,8 @@ export default function SharedMeal({ scene = "shared-meal", sizes = "(max-width:
   scene?: keyof typeof captions;
   sizes?: string;
 }) {
-  return <img src={`/media/${scene}-1200.webp`}
+  return <img className="shared-meal-image" src={`/media/${scene}-1200.webp`}
     srcSet={`/media/${scene}-560.webp 560w, /media/${scene}-1200.webp 1200w`}
     sizes={sizes} width="1200" height="800" alt={captions[scene]} loading="lazy" decoding="async" />;
 }
+
