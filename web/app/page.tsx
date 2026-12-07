@@ -29,8 +29,8 @@ export default async function Home() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurant).replace(/</g, "\\u003c") }} />
     <main id="main">
       <section className="hero" id="top" aria-labelledby="hero-title">
-        <Film priority file="/media/arrival.mp4" mobileFile="/media/arrival-mobile.mp4" poster="/media/arrival.webp" label="The restaurant entrance, the park and diners enjoying a meal" />
-        <div className="hero-shade" /><div className="hero-sign" aria-hidden="true">Rasoi Food Park<small>A family restaurant</small></div>
+        <Film priority file="/media/arrival.mp4" mobileFile="/media/arrival-mobile.mp4" poster="/media/arrival.webp" label="The Rasoi storefront and three dining scenes" />
+        <div className="hero-shade" />
         <div className="hero-in wrap"><div className="hero-copy">
           <h1 className="display" id="hero-title">Rasoi Food Park</h1>
           <p className="hero-sub">Indian &amp; Chinese kitchen · Family restaurant</p>
@@ -58,6 +58,7 @@ export default async function Home() {
     </main><Footer info={info}/>
   </>;
 }
+
 
 
 

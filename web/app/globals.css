@@ -247,18 +247,13 @@ body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
  @keyframes nav-progress { to { transform:scaleX(1); } }
 }
 .brand img { border-radius:8px; flex:none; }
-.hero-sign { position:absolute; top:36%; left:0; right:0; text-align:center; font: 500 clamp(2.5rem,7.6vw,9rem)/1 Georgia,serif; text-transform:uppercase; letter-spacing:-.045em; color:#ffe6a8; text-shadow:0 2px 4px #342415,0 7px 20px #211510; animation:sign-light 7s ease-in-out infinite alternate; }
-.hero-sign small { display:block; font:600 clamp(.65rem,1.45vw,1.5rem)/1.5 Georgia,serif; letter-spacing:.28em; margin-top:.65em; }
-@keyframes sign-light { from {opacity:.75;} to {opacity:1;} }
 .wave-break { position:relative; height:clamp(24px,4vw,64px); overflow:hidden; background:linear-gradient(110deg,#f6efdc,#eee6df 60%,#ece9e2); }
 .wave-break::after { content:""; position:absolute; inset:0 -100% 0 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='54' viewBox='0 0 800 54' preserveAspectRatio='none'%3E%3Cpath fill='none' stroke='%23c59645' stroke-opacity='.65' stroke-width='2' d='M0 27 Q100 -6 200 27 T400 27 T600 27 T800 27'/%3E%3C/svg%3E") repeat-x center/50% 100%; animation:wave-flow 12s linear infinite; }
 @keyframes wave-flow { to { transform:translateX(-50%); } }
 .particle-scene canvas { opacity:0; width:min(92%,1200px); height:clamp(120px,23vw,295px); margin:auto; display:block; touch-action:pan-y; }
 @media(max-width:760px) {
- .hero-sign { top:29%; padding-inline:12px; }
  .brand img { width:32px; height:32px; }
 }
-@media(max-height:510px) { .hero-sign { top:12%; font-size:clamp(1.75rem,5vw,4rem); } }
 .venue-filmstrip { position:relative; display:flex; align-items:center; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; overscroll-behavior-x:contain; }
 .venue-filmstrip figure { flex:0 0 clamp(320px,39vw,770px); scroll-snap-align:start; }
 .venue-filmstrip figure:last-child { margin-right:max(0px,calc(100% - clamp(320px,39vw,770px))); }
