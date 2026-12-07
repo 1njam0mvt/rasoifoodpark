@@ -14,6 +14,10 @@ import { pageMetadata, siteOrigin } from "@/lib/seo";
 export const generateMetadata = () => pageMetadata("/", "Rasoi Food Park | Family Restaurant in Kaliachak, Malda",
   "Explore Rasoi Food Park in Baliadanga on NH-12. Browse biryani, tandoor and Chinese dishes, see the seating, and call for home delivery.");
 
+const diningScenes = ["family-four", "supper-1200", "student-table", "shared-meal-1200", "family-lunch-1200", "momo-table-1200"];
+// The repeated opening frame makes the return from the sixth scene seamless.
+const diningFrames = [...diningScenes, diningScenes[0]];
+
 export const revalidate = 60;
 
 export default async function Home() {
@@ -42,7 +46,11 @@ export default async function Home() {
       <ParkStory/><div className="wave-break" aria-hidden="true"/>
       <VenueGallery/><MenuPreview sections={sections}/><TableTour/>
       <section className="menu-invite"><p className="eyebrow">Rasoi Food Park</p><h2 className="display">Fresh from the tandoor.<br/>Biryani by the bowl.<br/><em>Made to share.</em></h2><a className="pill pill-red" href="/menu">Open the full menu <span aria-hidden="true">↗</span></a><Wordmark/></section>
-      <figure className="room-portrait wrap"><Film file="/media/booth-film.mp4" mobileFile="/media/booth-film-mobile.mp4" poster="/media/window-booth.webp" label="Seven views of guests and tables in the Rasoi dining room"/><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
+      <figure className="room-portrait wrap"><div className="dining-sequence" role="img" aria-label="Families, a couple and students sharing meals at Rasoi-style booths">
+        <div className="dining-track">{diningFrames.map((file, index) =>
+          <img key={index} src={`/media/${file}.webp`} alt="" width="1536" height="1024" loading="lazy" decoding="async"/>
+        )}</div>
+      </div><figcaption><p className="eyebrow">Inside Rasoi</p><h2 className="display">A seat in the<br/>dining room.</h2></figcaption></figure>
       <section id="visit" className="visit wrap"><img src="/media/visit-front.webp" alt="Front entrance of Rasoi Food Park in Baliadanga" loading="lazy"/><div>
         <p className="eyebrow">Visit Rasoi</p><h2 className="display">Come by.<br/>Order ahead.</h2>
         <dl><div><dt>Find us</dt><dd>{info?.address || ADDRESS}</dd></div>{info?.opening_hours_text && <div><dt>Hours</dt><dd>{info.opening_hours_text}</dd></div>}
