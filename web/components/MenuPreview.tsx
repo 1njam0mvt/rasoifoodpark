@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useRef, useCallback } from "react";
 import useSceneProgress from "./useSceneProgress";
@@ -41,7 +41,7 @@ export default function MenuPreview({ sections }: { sections: MenuSection[] }) {
   }
   if (!dishes.length) return null;
   return <section ref={scene} className="preview wrap" aria-labelledby="menu-heading"><div>
-    <p className="eyebrow">The menu</p><h2 className="display" id="menu-heading">Curries<br/>&amp; biryani.</h2>
+    <p className="eyebrow">The menu</p><h2 className="display" id="menu-heading">Curries <br/>&amp; biryani.</h2>
     <a href="/menu" className="pill pill-red">View full menu ↗</a></div>
     <div className="menu-carousel"><div className="menu-rail" ref={rail} tabIndex={0} aria-label="Browse dishes horizontally"
       onKeyDown={e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); advance(e.key === "ArrowRight" ? 1 : -1); } }}>

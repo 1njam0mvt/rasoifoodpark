@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Film from "./Film";
 import { useEffect, useRef } from "react";
@@ -26,7 +26,7 @@ export default function ParkStory() {
     return () => { cancelAnimationFrame(frame); size.disconnect(); window.removeEventListener("scroll", queue); window.removeEventListener("resize", queue); };
   }, []);
   return <section className="park-story" ref={scene}><div className="park-spread">
-    <Film file="/media/park-tour-4k.mp4" mobileFile="/media/park-tour-mobile.mp4" poster="/media/park.jpg" label="A pan across the palm trees and outdoor seating at Rasoi Food Park"/>
+    <Film file="/media/park-tour-4k.mp4" poster="/media/park.jpg" label="A pan across the palm trees and outdoor seating at Rasoi Food Park"/>
     <h2 className="display"><span ref={headline}>The park at Baliadanga</span></h2>
     <p>Open-air seating at Rasoi Food Park on NH-12, Kaliachak.</p>
   </div></section>;

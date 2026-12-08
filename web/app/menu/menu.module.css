@@ -128,3 +128,14 @@
 .dish { display:flow-root; }
 .order { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-top:10px; font-size:.8rem; }
 .order a,.order select { display:inline-flex; align-items:center; min-height:44px; max-width:100%; padding:6px 12px; border:1px solid var(--menu-rule); border-radius:8px; background:#fff9ef; color:var(--menu-wine); }
+.masthead { position:relative; grid-template-columns:1fr; min-height:clamp(176px,47vw,270px); background:center / cover url("/media/visit-front.webp"); }
+  .venue { display:none; }
+  .mastCopy { justify-self:start; margin:14px 5%; padding:9px 14px; border-radius:8px; background:transparent; text-shadow:none; }
+  .mastCopy p { margin:0; font-size:clamp(.95rem,3.8vw,1.35rem); color:rgb(255 241 206 / 78%); letter-spacing:.09em; -webkit-text-stroke:.45px #000; paint-order:stroke fill; }
+  .mastCopy h1 { margin:4px 0 0; font-size:clamp(3.6rem,14vw,6rem); font-family:Georgia,serif; font-weight:700; letter-spacing:-.045em; line-height:1; text-transform:none; color:rgb(255 249 237 / 62%); -webkit-text-stroke:1px #000; }
+@media (min-width:761px) {
+  .masthead { min-height:clamp(300px,30vw,480px); }
+  .mastCopy { margin-bottom:clamp(24px,3vw,48px); }
+  .mastCopy p { font-size:clamp(1.5rem,2.25vw,2.75rem); }
+  .mastCopy h1 { font-size:clamp(6.5rem,9.5vw,11rem); }
+}

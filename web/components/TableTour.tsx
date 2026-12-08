@@ -15,7 +15,7 @@ export default function TableTour() {
   const [index, setIndex] = useState(0);
   const view = views[index];
   return <section id="rooms" className="tour wrap" aria-labelledby="tour-title"><div>
-    <p className="eyebrow">The space</p><h2 className="display" id="tour-title">Find your<br/>table.</h2>
+    <p className="eyebrow">The space</p><h2 className="display" id="tour-title">Find your <br/>table.</h2>
     <p className="tour-caption" aria-live="polite">{view.caption}</p>
     <div className="tour-tabs" role="group" aria-label="Choose a venue view">{views.map((item,i) =>
       <button key={item.name} type="button" aria-pressed={i === index} onClick={() => setIndex(i)}>{item.name}</button>)}</div>
